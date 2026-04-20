@@ -1,0 +1,15 @@
+{
+  "name": "mcp-app-1",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "workspaces": ["frontend", "backend"],
+  "scripts": {
+    "dev": "npm run dev --workspace=mcp-app-frontend",
+    "dev:frontend": "npm run dev --workspace=mcp-app-frontend",
+    "dev:backend": "npm run dev --workspace=mcp-app-backend",
+    "build": "npm run build --workspace=mcp-app-frontend && npm run build --workspace=mcp-app-backend",
+    "build:frontend": "npm run build --workspace=mcp-app-frontend",
+    "build:backend": "npm run build --workspace=mcp-app-backend"
+  }
+}
