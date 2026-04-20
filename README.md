@@ -7,6 +7,16 @@ From the repo root you need **both** processes: `npm run dev:frontend` (or `npm 
 
 The Vite dev server uses a **fixed port `1420`** (see `frontend/vite.config.ts` and Tauri `devUrl`). Open **http://localhost:1420/** in the browser. If port `1420` is already in use, stop the other process or change the port in both places.
 
+## GitHub (create repo and push)
+
+This project is git-initialized on `main` with `origin` set to `https://github.com/imfromthefiye/mcp-app-1.git`. Secrets stay out of git (see root `.gitignore`).
+
+1. Install and log in: `brew install gh` (if needed), then `gh auth login`.
+2. Create the remote repo and push: from the repo root run  
+   `gh repo create mcp-app-1 --public --source=. --remote=origin --push`
+
+If you prefer the website: create an empty repo **mcp-app-1** under `imfromthefiye` (no README), then run `git push -u origin main`.
+
 ---
 
 ## React + TypeScript + Vite (frontend)
